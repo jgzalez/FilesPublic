@@ -1,0 +1,865 @@
+{
+  "estatus_code": "200",
+  "estatus_msg": "Consulta exitosa",
+  "data": {
+    "id_proyecto": 4469,
+    "cod_snip": 13928,
+    "cod_snip_historico": "13928",
+    "id_tipologia": 1,
+    "id_tipologia_desc": "CAPITAL FIJO",
+    "id_fase_actual": "I",
+    "estado_proyecto": "A",
+    "estado_proyecto_desc": "Arrastre",
+    "tipo_proyecto": "S",
+    "tipo_proyecto_desc": "Sectorial",
+    "fase_actual_desc": "Inversión",
+    "nom_proyecto": "RECUPERACIÓN DE LA COBERTURA VEGETAL EN CUENCAS HIDROGRÁFICAS DE LA REPÚBLICA DOMINICANA - MOPC.",
+    "des_proyecto": "EL PROYECTO DE RECUPERACIÓN DE LA COBERTURA PARA EL DESARROLLO SOSTENIBLE, ESTA ENMARCADO EN EL ÁMBITO DE LAS CUENCAS DEL RIO YAQUE DEL SUR, ARTIBONITO, NIZAITO Y EL LAGO ENRIQUILLO. LA INTERVENCIÓN DE ESTAS ACCIONES PERSIGUEN AFRONTAR LOS PROBLEMAS SOCIOECONOMICOS  Y MEDIOAMBIENTALES CARACTERIZADOS POR POR LOS ALTOS INDICES DE POBREZA Y DEGRADACIÓN AMBIENTAL",
+    "id_inst_responsable": 36,
+    "id_inst_responsable_sigla": "MOPC",
+    "id_inst_responsable_desc": "MINISTERIO DE OBRAS PUBLICAS Y COMUNICACIONES",
+    "id_inst_formuladora": 36,
+    "id_inst_formuladora_sigla": "MOPC",
+    "id_inst_formuladora_desc": "MINISTERIO DE OBRAS PUBLICAS Y COMUNICACIONES",
+    "id_inst_formuladora_capitulo": "0211",
+    "id_inst_formuladora_subcapitulo": "01",
+    "id_inst_formuladora_ue": "0001",
+    "des_objetivo": "RECUPERAR LOS RECURSOS NATUIRALES A TRAVES DEL DESARROLO SOSTENIBLE EN LAS CUENCAS HIDROGRAFICAS DE LOS RIOS YAQUE DEL SUR Y ARTIBONITO EN LA REGION SUR DEL PAIS",
+    "id_proceso": 39,
+    "id_proceso_des": "RECUPERACION",
+    "cod_funcion": "3201",
+    "id_area_influ": 3,
+    "cod_trf": "0000",
+    "fase": {
+      "id_proyecto": 4469,
+      "id_proyecto_fase": 4570,
+      "id_fase_actual": "I",
+      "fch_inicio": 2019,
+      "fch_fin": 2024,
+      "cod_periodo_formular": 2024,
+      "vlr_total_proyecto_fase": 2692395029.16
+    },
+    "componente": [
+      {
+        "id_proyecto": 4469,
+        "id_proyecto_componente": 12432,
+        "des_descripcion": "CONSTRUCCION DE CAMINOS VECINALES PARA EL PROYECTO DE RECUPERACIÓN DE LA COBERTURA VEGETAL PARA EL DESARROLLO SOSTENIBLE EN EL DISTRITO MUNICIPAL SABANETA, DE LA PROVINCIA SAN JUAN",
+        "id_componente": 1,
+        "presupuesto": [
+          {
+            "id_proyecto": 4469,
+            "id_componente": 12432,
+            "cod_fte_gral": "60",
+            "cod_fte_esp": "6135",
+            "cod_org_fin": "300",
+            "cod_objetal": "272401",
+            "vlr_importe": 30142857.00,
+            "cod_cuenta_presup": "2.7.2.4.01",
+            "cod_ref_funcion": "3.2.01",
+            "id_ppto": 28818
+          },
+          {
+            "id_proyecto": 4469,
+            "id_componente": 12432,
+            "cod_fte_gral": "60",
+            "cod_fte_esp": "6135",
+            "cod_org_fin": "300",
+            "cod_objetal": "247201",
+            "vlr_importe": 75629252.14,
+            "cod_cuenta_presup": "2.4.7.2.01",
+            "cod_ref_funcion": "3.2.01",
+            "id_ppto": 48736
+          }
+        ],
+        "cat_programatica": [
+          {
+            "id_proyecto": 4469,
+            "id_componente": 12432,
+            "cod_periodo": 2024,
+            "cod_capitulo": "0211",
+            "cod_subcapitulo": "01",
+            "cod_ue": "0001",
+            "cod_programa": "14",
+            "cod_subprograma": "00",
+            "cod_proyecto": "01",
+            "cod_actividad_obra": "0052",
+            "cod_responsable": "0008",
+            "cod_funcion": "3201"
+          }
+        ],
+        "programacion_poa": [],
+        "cronograma_financiero": [
+          {
+            "id_cronograma": 686875,
+            "id_componente": 12432,
+            "id_componente_desc": "CONSTRUCCION DE CAMINOS VECINALES PARA EL PROYECTO DE RECUPERACIÓN DE LA COBERTURA VEGETAL PARA EL DESARROLLO SOSTENIBLE EN EL DISTRITO MUNICIPAL SABANETA, DE LA PROVINCIA SAN JUAN",
+            "id_objetal_cod": "2.2.8.7.01",
+            "id_objetal_desc": "Estudios de ingeniería, arquitectura, investigaciones y análisis de factibilidad",
+            "meta_alcanzada": 60048879.00,
+            "en_ejecucion": 0.00,
+            "periodo_1": 0.00,
+            "periodo_2": 0.00,
+            "periodo_3": 0.00,
+            "periodo_4": 0.00,
+            "resto": 0.00,
+            "meta_alcanzada_en_ejecucion": 60048879.00,
+            "total": 60048879.00
+          },
+          {
+            "id_cronograma": 686877,
+            "id_componente": 12432,
+            "id_componente_desc": "CONSTRUCCION DE CAMINOS VECINALES PARA EL PROYECTO DE RECUPERACIÓN DE LA COBERTURA VEGETAL PARA EL DESARROLLO SOSTENIBLE EN EL DISTRITO MUNICIPAL SABANETA, DE LA PROVINCIA SAN JUAN",
+            "id_objetal_cod": "2.2.8.7.03",
+            "id_objetal_desc": "Servicios de contabilidad y auditoría",
+            "meta_alcanzada": 0.00,
+            "en_ejecucion": 0.00,
+            "periodo_1": 0.00,
+            "periodo_2": 0.00,
+            "periodo_3": 0.00,
+            "periodo_4": 0.00,
+            "resto": 0.00,
+            "meta_alcanzada_en_ejecucion": 0.00,
+            "total": 0.00
+          },
+          {
+            "id_cronograma": 686878,
+            "id_componente": 12432,
+            "id_componente_desc": "CONSTRUCCION DE CAMINOS VECINALES PARA EL PROYECTO DE RECUPERACIÓN DE LA COBERTURA VEGETAL PARA EL DESARROLLO SOSTENIBLE EN EL DISTRITO MUNICIPAL SABANETA, DE LA PROVINCIA SAN JUAN",
+            "id_objetal_cod": "2.7.2.4.01",
+            "id_objetal_desc": "Infraestructura terrestre y obras anexas",
+            "meta_alcanzada": 222346598.00,
+            "en_ejecucion": 167872860.00,
+            "periodo_1": 30142857.00,
+            "periodo_2": 0.00,
+            "periodo_3": 0.00,
+            "periodo_4": 0.00,
+            "resto": 0.00,
+            "meta_alcanzada_en_ejecucion": 390219458.00,
+            "total": 420362315.00
+          },
+          {
+            "id_cronograma": 686879,
+            "id_componente": 12432,
+            "id_componente_desc": "CONSTRUCCION DE CAMINOS VECINALES PARA EL PROYECTO DE RECUPERACIÓN DE LA COBERTURA VEGETAL PARA EL DESARROLLO SOSTENIBLE EN EL DISTRITO MUNICIPAL SABANETA, DE LA PROVINCIA SAN JUAN",
+            "id_objetal_cod": "2.4.7.2.01",
+            "id_objetal_desc": "Transferencias corrientes a Organismos Internacionales",
+            "meta_alcanzada": 0.00,
+            "en_ejecucion": 0.00,
+            "periodo_1": 75629252.14,
+            "periodo_2": 0.00,
+            "periodo_3": 0.00,
+            "periodo_4": 0.00,
+            "resto": 0.00,
+            "meta_alcanzada_en_ejecucion": 0.00,
+            "total": 75629252.14
+          }
+        ],
+        "cronograma_fisico": [
+          {
+            "id_cronograma": 686875,
+            "id_componente": 12432,
+            "id_componente_desc": "CONSTRUCCION DE CAMINOS VECINALES PARA EL PROYECTO DE RECUPERACIÓN DE LA COBERTURA VEGETAL PARA EL DESARROLLO SOSTENIBLE EN EL DISTRITO MUNICIPAL SABANETA, DE LA PROVINCIA SAN JUAN",
+            "id_objetal_cod": "2.2.8.7.01",
+            "id_objetal_desc": "Estudios de ingeniería, arquitectura, investigaciones y análisis de factibilidad",
+            "meta_alcanzada": 60048879.00,
+            "en_ejecucion": 0.00,
+            "periodo_1": 0.00,
+            "periodo_2": 0.00,
+            "periodo_3": 0.00,
+            "periodo_4": 0.00,
+            "resto": 0.00,
+            "meta_alcanzada_en_ejecucion": 60048879.00,
+            "total": 60048879.00
+          },
+          {
+            "id_cronograma": 686877,
+            "id_componente": 12432,
+            "id_componente_desc": "CONSTRUCCION DE CAMINOS VECINALES PARA EL PROYECTO DE RECUPERACIÓN DE LA COBERTURA VEGETAL PARA EL DESARROLLO SOSTENIBLE EN EL DISTRITO MUNICIPAL SABANETA, DE LA PROVINCIA SAN JUAN",
+            "id_objetal_cod": "2.2.8.7.03",
+            "id_objetal_desc": "Servicios de contabilidad y auditoría",
+            "meta_alcanzada": 0.00,
+            "en_ejecucion": 0.00,
+            "periodo_1": 0.00,
+            "periodo_2": 0.00,
+            "periodo_3": 0.00,
+            "periodo_4": 0.00,
+            "resto": 0.00,
+            "meta_alcanzada_en_ejecucion": 0.00,
+            "total": 0.00
+          },
+          {
+            "id_cronograma": 686878,
+            "id_componente": 12432,
+            "id_componente_desc": "CONSTRUCCION DE CAMINOS VECINALES PARA EL PROYECTO DE RECUPERACIÓN DE LA COBERTURA VEGETAL PARA EL DESARROLLO SOSTENIBLE EN EL DISTRITO MUNICIPAL SABANETA, DE LA PROVINCIA SAN JUAN",
+            "id_objetal_cod": "2.7.2.4.01",
+            "id_objetal_desc": "Infraestructura terrestre y obras anexas",
+            "meta_alcanzada": 222346598.00,
+            "en_ejecucion": 167872860.00,
+            "periodo_1": 30142857.00,
+            "periodo_2": 0.00,
+            "periodo_3": 0.00,
+            "periodo_4": 0.00,
+            "resto": 0.00,
+            "meta_alcanzada_en_ejecucion": 390219458.00,
+            "total": 420362315.00
+          },
+          {
+            "id_cronograma": 686879,
+            "id_componente": 12432,
+            "id_componente_desc": "CONSTRUCCION DE CAMINOS VECINALES PARA EL PROYECTO DE RECUPERACIÓN DE LA COBERTURA VEGETAL PARA EL DESARROLLO SOSTENIBLE EN EL DISTRITO MUNICIPAL SABANETA, DE LA PROVINCIA SAN JUAN",
+            "id_objetal_cod": "2.4.7.2.01",
+            "id_objetal_desc": "Transferencias corrientes a Organismos Internacionales",
+            "meta_alcanzada": 0.00,
+            "en_ejecucion": 0.00,
+            "periodo_1": 75629252.14,
+            "periodo_2": 0.00,
+            "periodo_3": 0.00,
+            "periodo_4": 0.00,
+            "resto": 0.00,
+            "meta_alcanzada_en_ejecucion": 0.00,
+            "total": 75629252.14
+          }
+        ]
+      },
+      {
+        "id_proyecto": 4469,
+        "id_proyecto_componente": 12433,
+        "des_descripcion": "CONSTRUCCION DE CAMINOS VECINALES PARA EL PROYECTO RECUPERACION DE LA COBERTURA VEGETAL PARA EL DESARROLLO SOSTENIBLE DE LA PROVINCIA BARAHONA",
+        "id_componente": 1,
+        "presupuesto": [
+          {
+            "id_proyecto": 4469,
+            "id_componente": 12433,
+            "cod_fte_gral": "60",
+            "cod_fte_esp": "6135",
+            "cod_org_fin": "300",
+            "cod_objetal": "272401",
+            "vlr_importe": 30142857.00,
+            "cod_cuenta_presup": "2.7.2.4.01",
+            "cod_ref_funcion": "3.2.01",
+            "id_ppto": 28820
+          }
+        ],
+        "cat_programatica": [
+          {
+            "id_proyecto": 4469,
+            "id_componente": 12433,
+            "cod_periodo": 2024,
+            "cod_capitulo": "0211",
+            "cod_subcapitulo": "01",
+            "cod_ue": "0001",
+            "cod_programa": "14",
+            "cod_subprograma": "00",
+            "cod_proyecto": "01",
+            "cod_actividad_obra": "0053",
+            "cod_responsable": "0008",
+            "cod_funcion": "3201"
+          }
+        ],
+        "programacion_poa": [],
+        "cronograma_financiero": [
+          {
+            "id_cronograma": 686882,
+            "id_componente": 12433,
+            "id_componente_desc": "CONSTRUCCION DE CAMINOS VECINALES PARA EL PROYECTO RECUPERACION DE LA COBERTURA VEGETAL PARA EL DESARROLLO SOSTENIBLE DE LA PROVINCIA BARAHONA",
+            "id_objetal_cod": "2.2.8.7.01",
+            "id_objetal_desc": "Estudios de ingeniería, arquitectura, investigaciones y análisis de factibilidad",
+            "meta_alcanzada": 47602028.00,
+            "en_ejecucion": 1049959.00,
+            "periodo_1": 0.00,
+            "periodo_2": 0.00,
+            "periodo_3": 0.00,
+            "periodo_4": 0.00,
+            "resto": 0.00,
+            "meta_alcanzada_en_ejecucion": 48651987.00,
+            "total": 48651987.00
+          },
+          {
+            "id_cronograma": 686883,
+            "id_componente": 12433,
+            "id_componente_desc": "CONSTRUCCION DE CAMINOS VECINALES PARA EL PROYECTO RECUPERACION DE LA COBERTURA VEGETAL PARA EL DESARROLLO SOSTENIBLE DE LA PROVINCIA BARAHONA",
+            "id_objetal_cod": "2.7.2.4.01",
+            "id_objetal_desc": "Infraestructura terrestre y obras anexas",
+            "meta_alcanzada": 140525065.00,
+            "en_ejecucion": 186902018.11,
+            "periodo_1": 30142857.00,
+            "periodo_2": 0.00,
+            "periodo_3": 0.00,
+            "periodo_4": 0.00,
+            "resto": 0.00,
+            "meta_alcanzada_en_ejecucion": 327427083.11,
+            "total": 357569940.11
+          }
+        ],
+        "cronograma_fisico": [
+          {
+            "id_cronograma": 686882,
+            "id_componente": 12433,
+            "id_componente_desc": "CONSTRUCCION DE CAMINOS VECINALES PARA EL PROYECTO RECUPERACION DE LA COBERTURA VEGETAL PARA EL DESARROLLO SOSTENIBLE DE LA PROVINCIA BARAHONA",
+            "id_objetal_cod": "2.2.8.7.01",
+            "id_objetal_desc": "Estudios de ingeniería, arquitectura, investigaciones y análisis de factibilidad",
+            "meta_alcanzada": 47602028.00,
+            "en_ejecucion": 1049959.00,
+            "periodo_1": 0.00,
+            "periodo_2": 0.00,
+            "periodo_3": 0.00,
+            "periodo_4": 0.00,
+            "resto": 0.00,
+            "meta_alcanzada_en_ejecucion": 48651987.00,
+            "total": 48651987.00
+          },
+          {
+            "id_cronograma": 686883,
+            "id_componente": 12433,
+            "id_componente_desc": "CONSTRUCCION DE CAMINOS VECINALES PARA EL PROYECTO RECUPERACION DE LA COBERTURA VEGETAL PARA EL DESARROLLO SOSTENIBLE DE LA PROVINCIA BARAHONA",
+            "id_objetal_cod": "2.7.2.4.01",
+            "id_objetal_desc": "Infraestructura terrestre y obras anexas",
+            "meta_alcanzada": 140525065.00,
+            "en_ejecucion": 186902018.11,
+            "periodo_1": 30142857.00,
+            "periodo_2": 0.00,
+            "periodo_3": 0.00,
+            "periodo_4": 0.00,
+            "resto": 0.00,
+            "meta_alcanzada_en_ejecucion": 327427083.11,
+            "total": 357569940.11
+          }
+        ]
+      },
+      {
+        "id_proyecto": 4469,
+        "id_proyecto_componente": 12434,
+        "des_descripcion": "CONSTRUCCION DE CAMINOS VECINALES PARA EL PROYECTO RECUPERACION DE LA COBERTURA VEGETAL PARA EL DESARROLLO SOSTENIBLE EN LA SIERRA DE NEYBA, BAHORUCO",
+        "id_componente": 1,
+        "presupuesto": [
+          {
+            "id_proyecto": 4469,
+            "id_componente": 12434,
+            "cod_fte_gral": "60",
+            "cod_fte_esp": "6135",
+            "cod_org_fin": "300",
+            "cod_objetal": "272401",
+            "vlr_importe": 30142857.00,
+            "cod_cuenta_presup": "2.7.2.4.01",
+            "cod_ref_funcion": "3.2.01",
+            "id_ppto": 28822
+          }
+        ],
+        "cat_programatica": [
+          {
+            "id_proyecto": 4469,
+            "id_componente": 12434,
+            "cod_periodo": 2024,
+            "cod_capitulo": "0211",
+            "cod_subcapitulo": "01",
+            "cod_ue": "0001",
+            "cod_programa": "14",
+            "cod_subprograma": "00",
+            "cod_proyecto": "01",
+            "cod_actividad_obra": "0054",
+            "cod_responsable": "0008",
+            "cod_funcion": "3201"
+          }
+        ],
+        "programacion_poa": [],
+        "cronograma_financiero": [
+          {
+            "id_cronograma": 686886,
+            "id_componente": 12434,
+            "id_componente_desc": "CONSTRUCCION DE CAMINOS VECINALES PARA EL PROYECTO RECUPERACION DE LA COBERTURA VEGETAL PARA EL DESARROLLO SOSTENIBLE EN LA SIERRA DE NEYBA, BAHORUCO",
+            "id_objetal_cod": "2.2.8.7.01",
+            "id_objetal_desc": "Estudios de ingeniería, arquitectura, investigaciones y análisis de factibilidad",
+            "meta_alcanzada": 61226358.00,
+            "en_ejecucion": 0.00,
+            "periodo_1": 0.00,
+            "periodo_2": 0.00,
+            "periodo_3": 0.00,
+            "periodo_4": 0.00,
+            "resto": 0.00,
+            "meta_alcanzada_en_ejecucion": 61226358.00,
+            "total": 61226358.00
+          },
+          {
+            "id_cronograma": 686887,
+            "id_componente": 12434,
+            "id_componente_desc": "CONSTRUCCION DE CAMINOS VECINALES PARA EL PROYECTO RECUPERACION DE LA COBERTURA VEGETAL PARA EL DESARROLLO SOSTENIBLE EN LA SIERRA DE NEYBA, BAHORUCO",
+            "id_objetal_cod": "2.7.2.4.01",
+            "id_objetal_desc": "Infraestructura terrestre y obras anexas",
+            "meta_alcanzada": 152122694.00,
+            "en_ejecucion": 3012870.21,
+            "periodo_1": 30142857.00,
+            "periodo_2": 0.00,
+            "periodo_3": 0.00,
+            "periodo_4": 0.00,
+            "resto": 0.00,
+            "meta_alcanzada_en_ejecucion": 155135564.21,
+            "total": 185278421.21
+          }
+        ],
+        "cronograma_fisico": [
+          {
+            "id_cronograma": 686886,
+            "id_componente": 12434,
+            "id_componente_desc": "CONSTRUCCION DE CAMINOS VECINALES PARA EL PROYECTO RECUPERACION DE LA COBERTURA VEGETAL PARA EL DESARROLLO SOSTENIBLE EN LA SIERRA DE NEYBA, BAHORUCO",
+            "id_objetal_cod": "2.2.8.7.01",
+            "id_objetal_desc": "Estudios de ingeniería, arquitectura, investigaciones y análisis de factibilidad",
+            "meta_alcanzada": 61226358.00,
+            "en_ejecucion": 0.00,
+            "periodo_1": 0.00,
+            "periodo_2": 0.00,
+            "periodo_3": 0.00,
+            "periodo_4": 0.00,
+            "resto": 0.00,
+            "meta_alcanzada_en_ejecucion": 61226358.00,
+            "total": 61226358.00
+          },
+          {
+            "id_cronograma": 686887,
+            "id_componente": 12434,
+            "id_componente_desc": "CONSTRUCCION DE CAMINOS VECINALES PARA EL PROYECTO RECUPERACION DE LA COBERTURA VEGETAL PARA EL DESARROLLO SOSTENIBLE EN LA SIERRA DE NEYBA, BAHORUCO",
+            "id_objetal_cod": "2.7.2.4.01",
+            "id_objetal_desc": "Infraestructura terrestre y obras anexas",
+            "meta_alcanzada": 152122694.00,
+            "en_ejecucion": 3012870.21,
+            "periodo_1": 30142857.00,
+            "periodo_2": 0.00,
+            "periodo_3": 0.00,
+            "periodo_4": 0.00,
+            "resto": 0.00,
+            "meta_alcanzada_en_ejecucion": 155135564.21,
+            "total": 185278421.21
+          }
+        ]
+      },
+      {
+        "id_proyecto": 4469,
+        "id_proyecto_componente": 12435,
+        "des_descripcion": "CONSTRUCCION DE CAMINOS VECINALES PARA EL PROYECTO RECUPERACION DE LA COBERTURA VEGETAL PARA EL DESARROLLO SOSTENIBLE EN LOS FRIOS, EL MONTAZO ARROYO CANO, LOS MONTACITOS EN LAS PROVINCIAS AZUA Y SAN JUAN",
+        "id_componente": 1,
+        "presupuesto": [
+          {
+            "id_proyecto": 4469,
+            "id_componente": 12435,
+            "cod_fte_gral": "60",
+            "cod_fte_esp": "6135",
+            "cod_org_fin": "300",
+            "cod_objetal": "272401",
+            "vlr_importe": 3525751.32,
+            "cod_cuenta_presup": "2.7.2.4.01",
+            "cod_ref_funcion": "3.2.01",
+            "id_ppto": 28824
+          }
+        ],
+        "cat_programatica": [
+          {
+            "id_proyecto": 4469,
+            "id_componente": 12435,
+            "cod_periodo": 2024,
+            "cod_capitulo": "0211",
+            "cod_subcapitulo": "01",
+            "cod_ue": "0001",
+            "cod_programa": "14",
+            "cod_subprograma": "00",
+            "cod_proyecto": "01",
+            "cod_actividad_obra": "0055",
+            "cod_responsable": "0008",
+            "cod_funcion": "3201"
+          }
+        ],
+        "programacion_poa": [],
+        "cronograma_financiero": [
+          {
+            "id_cronograma": 686890,
+            "id_componente": 12435,
+            "id_componente_desc": "CONSTRUCCION DE CAMINOS VECINALES PARA EL PROYECTO RECUPERACION DE LA COBERTURA VEGETAL PARA EL DESARROLLO SOSTENIBLE EN LOS FRIOS, EL MONTAZO ARROYO CANO, LOS MONTACITOS EN LAS PROVINCIAS AZUA Y SAN JUAN",
+            "id_objetal_cod": "2.2.8.7.01",
+            "id_objetal_desc": "Estudios de ingeniería, arquitectura, investigaciones y análisis de factibilidad",
+            "meta_alcanzada": 52323814.00,
+            "en_ejecucion": 315000.00,
+            "periodo_1": 0.00,
+            "periodo_2": 0.00,
+            "periodo_3": 0.00,
+            "periodo_4": 0.00,
+            "resto": 0.00,
+            "meta_alcanzada_en_ejecucion": 52638814.00,
+            "total": 52638814.00
+          },
+          {
+            "id_cronograma": 686891,
+            "id_componente": 12435,
+            "id_componente_desc": "CONSTRUCCION DE CAMINOS VECINALES PARA EL PROYECTO RECUPERACION DE LA COBERTURA VEGETAL PARA EL DESARROLLO SOSTENIBLE EN LOS FRIOS, EL MONTAZO ARROYO CANO, LOS MONTACITOS EN LAS PROVINCIAS AZUA Y SAN JUAN",
+            "id_objetal_cod": "2.7.2.4.01",
+            "id_objetal_desc": "Infraestructura terrestre y obras anexas",
+            "meta_alcanzada": 375923204.00,
+            "en_ejecucion": 26927030.42,
+            "periodo_1": 3525751.32,
+            "periodo_2": 0.00,
+            "periodo_3": 0.00,
+            "periodo_4": 0.00,
+            "resto": 0.00,
+            "meta_alcanzada_en_ejecucion": 402850234.42,
+            "total": 406375985.74
+          }
+        ],
+        "cronograma_fisico": [
+          {
+            "id_cronograma": 686890,
+            "id_componente": 12435,
+            "id_componente_desc": "CONSTRUCCION DE CAMINOS VECINALES PARA EL PROYECTO RECUPERACION DE LA COBERTURA VEGETAL PARA EL DESARROLLO SOSTENIBLE EN LOS FRIOS, EL MONTAZO ARROYO CANO, LOS MONTACITOS EN LAS PROVINCIAS AZUA Y SAN JUAN",
+            "id_objetal_cod": "2.2.8.7.01",
+            "id_objetal_desc": "Estudios de ingeniería, arquitectura, investigaciones y análisis de factibilidad",
+            "meta_alcanzada": 52323814.00,
+            "en_ejecucion": 315000.00,
+            "periodo_1": 0.00,
+            "periodo_2": 0.00,
+            "periodo_3": 0.00,
+            "periodo_4": 0.00,
+            "resto": 0.00,
+            "meta_alcanzada_en_ejecucion": 52638814.00,
+            "total": 52638814.00
+          },
+          {
+            "id_cronograma": 686891,
+            "id_componente": 12435,
+            "id_componente_desc": "CONSTRUCCION DE CAMINOS VECINALES PARA EL PROYECTO RECUPERACION DE LA COBERTURA VEGETAL PARA EL DESARROLLO SOSTENIBLE EN LOS FRIOS, EL MONTAZO ARROYO CANO, LOS MONTACITOS EN LAS PROVINCIAS AZUA Y SAN JUAN",
+            "id_objetal_cod": "2.7.2.4.01",
+            "id_objetal_desc": "Infraestructura terrestre y obras anexas",
+            "meta_alcanzada": 375923204.00,
+            "en_ejecucion": 26927030.42,
+            "periodo_1": 3525751.32,
+            "periodo_2": 0.00,
+            "periodo_3": 0.00,
+            "periodo_4": 0.00,
+            "resto": 0.00,
+            "meta_alcanzada_en_ejecucion": 402850234.42,
+            "total": 406375985.74
+          }
+        ]
+      },
+      {
+        "id_proyecto": 4469,
+        "id_proyecto_componente": 12436,
+        "des_descripcion": "CONSTRUCCION DE CAMINOS VECINALES PARA EL PROYECTO RECUPERACION DE LA COBERTURA VEGETAL PARA EL DESARROLLO SOSTENIBLE EN LAS CANITAS,CUENCA ALTA DE LA PRESA SABANA YEGUA,PADRE LAS CASA,PROVINCIA AZUA",
+        "id_componente": 1,
+        "presupuesto": [
+          {
+            "id_proyecto": 4469,
+            "id_componente": 12436,
+            "cod_fte_gral": "60",
+            "cod_fte_esp": "6135",
+            "cod_org_fin": "300",
+            "cod_objetal": "272401",
+            "vlr_importe": 856088.52,
+            "cod_cuenta_presup": "2.7.2.4.01",
+            "cod_ref_funcion": "3.2.01",
+            "id_ppto": 28826
+          }
+        ],
+        "cat_programatica": [
+          {
+            "id_proyecto": 4469,
+            "id_componente": 12436,
+            "cod_periodo": 2024,
+            "cod_capitulo": "0211",
+            "cod_subcapitulo": "01",
+            "cod_ue": "0001",
+            "cod_programa": "14",
+            "cod_subprograma": "00",
+            "cod_proyecto": "01",
+            "cod_actividad_obra": "0056",
+            "cod_responsable": "0008",
+            "cod_funcion": "3201"
+          }
+        ],
+        "programacion_poa": [],
+        "cronograma_financiero": [
+          {
+            "id_cronograma": 686894,
+            "id_componente": 12436,
+            "id_componente_desc": "CONSTRUCCION DE CAMINOS VECINALES PARA EL PROYECTO RECUPERACION DE LA COBERTURA VEGETAL PARA EL DESARROLLO SOSTENIBLE EN LAS CANITAS,CUENCA ALTA DE LA PRESA SABANA YEGUA,PADRE LAS CASA,PROVINCIA AZUA",
+            "id_objetal_cod": "2.2.8.7.01",
+            "id_objetal_desc": "Estudios de ingeniería, arquitectura, investigaciones y análisis de factibilidad",
+            "meta_alcanzada": 21496721.00,
+            "en_ejecucion": 5631046.00,
+            "periodo_1": 0.00,
+            "periodo_2": 0.00,
+            "periodo_3": 0.00,
+            "periodo_4": 0.00,
+            "resto": 0.00,
+            "meta_alcanzada_en_ejecucion": 27127767.00,
+            "total": 27127767.00
+          },
+          {
+            "id_cronograma": 686895,
+            "id_componente": 12436,
+            "id_componente_desc": "CONSTRUCCION DE CAMINOS VECINALES PARA EL PROYECTO RECUPERACION DE LA COBERTURA VEGETAL PARA EL DESARROLLO SOSTENIBLE EN LAS CANITAS,CUENCA ALTA DE LA PRESA SABANA YEGUA,PADRE LAS CASA,PROVINCIA AZUA",
+            "id_objetal_cod": "2.7.2.4.01",
+            "id_objetal_desc": "Infraestructura terrestre y obras anexas",
+            "meta_alcanzada": 164670460.00,
+            "en_ejecucion": 112037742.21,
+            "periodo_1": 856088.52,
+            "periodo_2": 0.00,
+            "periodo_3": 0.00,
+            "periodo_4": 0.00,
+            "resto": 0.00,
+            "meta_alcanzada_en_ejecucion": 276708202.21,
+            "total": 277564290.73
+          }
+        ],
+        "cronograma_fisico": [
+          {
+            "id_cronograma": 686894,
+            "id_componente": 12436,
+            "id_componente_desc": "CONSTRUCCION DE CAMINOS VECINALES PARA EL PROYECTO RECUPERACION DE LA COBERTURA VEGETAL PARA EL DESARROLLO SOSTENIBLE EN LAS CANITAS,CUENCA ALTA DE LA PRESA SABANA YEGUA,PADRE LAS CASA,PROVINCIA AZUA",
+            "id_objetal_cod": "2.2.8.7.01",
+            "id_objetal_desc": "Estudios de ingeniería, arquitectura, investigaciones y análisis de factibilidad",
+            "meta_alcanzada": 21496721.00,
+            "en_ejecucion": 5631046.00,
+            "periodo_1": 0.00,
+            "periodo_2": 0.00,
+            "periodo_3": 0.00,
+            "periodo_4": 0.00,
+            "resto": 0.00,
+            "meta_alcanzada_en_ejecucion": 27127767.00,
+            "total": 27127767.00
+          },
+          {
+            "id_cronograma": 686895,
+            "id_componente": 12436,
+            "id_componente_desc": "CONSTRUCCION DE CAMINOS VECINALES PARA EL PROYECTO RECUPERACION DE LA COBERTURA VEGETAL PARA EL DESARROLLO SOSTENIBLE EN LAS CANITAS,CUENCA ALTA DE LA PRESA SABANA YEGUA,PADRE LAS CASA,PROVINCIA AZUA",
+            "id_objetal_cod": "2.7.2.4.01",
+            "id_objetal_desc": "Infraestructura terrestre y obras anexas",
+            "meta_alcanzada": 164670460.00,
+            "en_ejecucion": 112037742.21,
+            "periodo_1": 856088.52,
+            "periodo_2": 0.00,
+            "periodo_3": 0.00,
+            "periodo_4": 0.00,
+            "resto": 0.00,
+            "meta_alcanzada_en_ejecucion": 276708202.21,
+            "total": 277564290.73
+          }
+        ]
+      },
+      {
+        "id_proyecto": 4469,
+        "id_proyecto_componente": 12437,
+        "des_descripcion": "CONSTRUCCION DE CAMINOS VECINALES PARA EL PROYECTO RECUPERACION DE LA COBERTURA VEGETAL PARA EL DESARROLLO SOSTENIBLE EN LA SIERRA DE NEYBA, PROVINCIA INDEPENDENCIA",
+        "id_componente": 1,
+        "presupuesto": [
+          {
+            "id_proyecto": 4469,
+            "id_componente": 12437,
+            "cod_fte_gral": "60",
+            "cod_fte_esp": "6135",
+            "cod_org_fin": "300",
+            "cod_objetal": "272401",
+            "vlr_importe": 53262337.02,
+            "cod_cuenta_presup": "2.7.2.4.01",
+            "cod_ref_funcion": "3.2.01",
+            "id_ppto": 28828
+          }
+        ],
+        "cat_programatica": [
+          {
+            "id_proyecto": 4469,
+            "id_componente": 12437,
+            "cod_periodo": 2024,
+            "cod_capitulo": "0211",
+            "cod_subcapitulo": "01",
+            "cod_ue": "0001",
+            "cod_programa": "14",
+            "cod_subprograma": "00",
+            "cod_proyecto": "01",
+            "cod_actividad_obra": "0057",
+            "cod_responsable": "0008",
+            "cod_funcion": "3201"
+          }
+        ],
+        "programacion_poa": [],
+        "cronograma_financiero": [
+          {
+            "id_cronograma": 686898,
+            "id_componente": 12437,
+            "id_componente_desc": "CONSTRUCCION DE CAMINOS VECINALES PARA EL PROYECTO RECUPERACION DE LA COBERTURA VEGETAL PARA EL DESARROLLO SOSTENIBLE EN LA SIERRA DE NEYBA, PROVINCIA INDEPENDENCIA",
+            "id_objetal_cod": "2.2.8.7.01",
+            "id_objetal_desc": "Estudios de ingeniería, arquitectura, investigaciones y análisis de factibilidad",
+            "meta_alcanzada": 24854219.00,
+            "en_ejecucion": 586946.00,
+            "periodo_1": 0.00,
+            "periodo_2": 0.00,
+            "periodo_3": 0.00,
+            "periodo_4": 0.00,
+            "resto": 0.00,
+            "meta_alcanzada_en_ejecucion": 25441165.00,
+            "total": 25441165.00
+          },
+          {
+            "id_cronograma": 686899,
+            "id_componente": 12437,
+            "id_componente_desc": "CONSTRUCCION DE CAMINOS VECINALES PARA EL PROYECTO RECUPERACION DE LA COBERTURA VEGETAL PARA EL DESARROLLO SOSTENIBLE EN LA SIERRA DE NEYBA, PROVINCIA INDEPENDENCIA",
+            "id_objetal_cod": "2.7.2.4.01",
+            "id_objetal_desc": "Infraestructura terrestre y obras anexas",
+            "meta_alcanzada": 180494986.00,
+            "en_ejecucion": 27419648.21,
+            "periodo_1": 53262337.02,
+            "periodo_2": 0.00,
+            "periodo_3": 0.00,
+            "periodo_4": 0.00,
+            "resto": 0.00,
+            "meta_alcanzada_en_ejecucion": 207914634.21,
+            "total": 261176971.23
+          }
+        ],
+        "cronograma_fisico": [
+          {
+            "id_cronograma": 686898,
+            "id_componente": 12437,
+            "id_componente_desc": "CONSTRUCCION DE CAMINOS VECINALES PARA EL PROYECTO RECUPERACION DE LA COBERTURA VEGETAL PARA EL DESARROLLO SOSTENIBLE EN LA SIERRA DE NEYBA, PROVINCIA INDEPENDENCIA",
+            "id_objetal_cod": "2.2.8.7.01",
+            "id_objetal_desc": "Estudios de ingeniería, arquitectura, investigaciones y análisis de factibilidad",
+            "meta_alcanzada": 24854219.00,
+            "en_ejecucion": 586946.00,
+            "periodo_1": 0.00,
+            "periodo_2": 0.00,
+            "periodo_3": 0.00,
+            "periodo_4": 0.00,
+            "resto": 0.00,
+            "meta_alcanzada_en_ejecucion": 25441165.00,
+            "total": 25441165.00
+          },
+          {
+            "id_cronograma": 686899,
+            "id_componente": 12437,
+            "id_componente_desc": "CONSTRUCCION DE CAMINOS VECINALES PARA EL PROYECTO RECUPERACION DE LA COBERTURA VEGETAL PARA EL DESARROLLO SOSTENIBLE EN LA SIERRA DE NEYBA, PROVINCIA INDEPENDENCIA",
+            "id_objetal_cod": "2.7.2.4.01",
+            "id_objetal_desc": "Infraestructura terrestre y obras anexas",
+            "meta_alcanzada": 180494986.00,
+            "en_ejecucion": 27419648.21,
+            "periodo_1": 53262337.02,
+            "periodo_2": 0.00,
+            "periodo_3": 0.00,
+            "periodo_4": 0.00,
+            "resto": 0.00,
+            "meta_alcanzada_en_ejecucion": 207914634.21,
+            "total": 261176971.23
+          }
+        ]
+      }
+    ],
+    "ubi_geografica": [
+      {
+        "id_proyecto": 4469,
+        "id_geografico": 36,
+        "vlr_porcentaje": 14.00
+      },
+      {
+        "id_proyecto": 4469,
+        "id_geografico": 37,
+        "vlr_porcentaje": 16.00
+      },
+      {
+        "id_proyecto": 4469,
+        "id_geografico": 28,
+        "vlr_porcentaje": 28.00
+      },
+      {
+        "id_proyecto": 4469,
+        "id_geografico": 34,
+        "vlr_porcentaje": 14.00
+      },
+      {
+        "id_proyecto": 4469,
+        "id_geografico": 32,
+        "vlr_porcentaje": 14.00
+      },
+      {
+        "id_proyecto": 4469,
+        "id_geografico": 33,
+        "vlr_porcentaje": 14.00
+      }
+    ],
+    "documentos_adjuntos": [
+      {
+        "id_docs": 3634,
+        "id_tipo_documento_txt": "Documento de Proyecto (Perfil, Prefactibilidad, Factibilidad)",
+        "nombre": "001-PERFIL BASICO HONDO VALLE Y JUAN SANTIAGO.doc.doc",
+        "archivo": "20200528100618189.doc",
+        "doc_url": "https://snip.mepyd.gob.do/documentos/20200528100618189.doc",
+        "id_proyecto": 4469
+      },
+      {
+        "id_docs": 3635,
+        "id_tipo_documento_txt": "Documento de Proyecto (Perfil, Prefactibilidad, Factibilidad)",
+        "nombre": "002-PERFIL BASICO SABANETA1.doc.doc",
+        "archivo": "20200528100632189.doc",
+        "doc_url": "https://snip.mepyd.gob.do/documentos/20200528100632189.doc",
+        "id_proyecto": 4469
+      },
+      {
+        "id_docs": 3636,
+        "id_tipo_documento_txt": "Documento de Proyecto (Perfil, Prefactibilidad, Factibilidad)",
+        "nombre": "003-PERFIL BASICO LAS CANITAS.doc.doc",
+        "archivo": "20200528100641189.doc",
+        "doc_url": "https://snip.mepyd.gob.do/documentos/20200528100641189.doc",
+        "id_proyecto": 4469
+      },
+      {
+        "id_docs": 3637,
+        "id_tipo_documento_txt": "Documento de Proyecto (Perfil, Prefactibilidad, Factibilidad)",
+        "nombre": "004-PERFIL BASICO INDEPENDENCIA.doc.doc",
+        "archivo": "20200528100650189.doc",
+        "doc_url": "https://snip.mepyd.gob.do/documentos/20200528100650189.doc",
+        "id_proyecto": 4469
+      },
+      {
+        "id_docs": 3638,
+        "id_tipo_documento_txt": "Documento de Proyecto (Perfil, Prefactibilidad, Factibilidad)",
+        "nombre": "005-PERFILBASICO BAHORUCO.doc.doc",
+        "archivo": "20200528100659189.doc",
+        "doc_url": "https://snip.mepyd.gob.do/documentos/20200528100659189.doc",
+        "id_proyecto": 4469
+      },
+      {
+        "id_docs": 3639,
+        "id_tipo_documento_txt": "Documento de Proyecto (Perfil, Prefactibilidad, Factibilidad)",
+        "nombre": "006-PERFIL BASICO LOS FRIOS.doc.doc",
+        "archivo": "20200528100708189.doc",
+        "doc_url": "https://snip.mepyd.gob.do/documentos/20200528100708189.doc",
+        "id_proyecto": 4469
+      },
+      {
+        "id_docs": 3640,
+        "id_tipo_documento_txt": "Documento de Proyecto (Perfil, Prefactibilidad, Factibilidad)",
+        "nombre": "007-PERFIL BASICO BARAHONA.doc.doc",
+        "archivo": "20200528100718189.doc",
+        "doc_url": "https://snip.mepyd.gob.do/documentos/20200528100718189.doc",
+        "id_proyecto": 4469
+      },
+      {
+        "id_docs": 3641,
+        "id_tipo_documento_txt": "Autorización Presidencial",
+        "nombre": "APROB SNIP PROVISIONAL0001.pdf.pdf",
+        "archivo": "20200528100734189.pdf",
+        "doc_url": "https://snip.mepyd.gob.do/documentos/20200528100734189.pdf",
+        "id_proyecto": 4469
+      },
+      {
+        "id_docs": 3642,
+        "id_tipo_documento_txt": "Otros",
+        "nombre": "Desglose Presupuestal por Objetal.xlsx.xlsx",
+        "archivo": "20200528100744189.xlsx",
+        "doc_url": "https://snip.mepyd.gob.do/documentos/20200528100744189.xlsx",
+        "id_proyecto": 4469
+      },
+      {
+        "id_docs": 4329,
+        "id_tipo_documento_txt": "Otros",
+        "nombre": "13928 lista de verificación.pdf.pdf",
+        "archivo": "20200605113730189.pdf",
+        "doc_url": "https://snip.mepyd.gob.do/documentos/20200605113730189.pdf",
+        "id_proyecto": 4469
+      }
+    ]
+  }
+}
